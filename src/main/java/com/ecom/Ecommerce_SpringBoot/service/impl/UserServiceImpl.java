@@ -1,4 +1,4 @@
-package com.ecom.Ecommerce_SpringBoot.service.implement;
+package com.ecom.Ecommerce_SpringBoot.service.impl;
 
 import com.ecom.Ecommerce_SpringBoot.entities.UserDtls;
 import com.ecom.Ecommerce_SpringBoot.persistence.UserDAO;
@@ -10,7 +10,6 @@ import org.springframework.stereotype.Service;
 
 import java.util.Date;
 import java.util.List;
-import java.util.Optional;
 
 @Service
 public class UserServiceImpl implements UserService {
