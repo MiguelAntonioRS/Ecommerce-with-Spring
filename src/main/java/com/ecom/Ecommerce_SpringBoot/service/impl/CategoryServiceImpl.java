@@ -1,4 +1,4 @@
-package com.ecom.Ecommerce_SpringBoot.service.implement;
+package com.ecom.Ecommerce_SpringBoot.service.impl;
 
 import com.ecom.Ecommerce_SpringBoot.entities.Category;
 import com.ecom.Ecommerce_SpringBoot.persistence.CategoryDAO;
