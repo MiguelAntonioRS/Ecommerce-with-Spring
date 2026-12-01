@@ -1,4 +1,4 @@
-package com.ecom.Ecommerce_SpringBoot.service.implement;
+package com.ecom.Ecommerce_SpringBoot.service.impl;
 
 import com.ecom.Ecommerce_SpringBoot.entities.Cart;
 import com.ecom.Ecommerce_SpringBoot.entities.Product;
@@ -11,12 +11,9 @@ import com.ecom.Ecommerce_SpringBoot.service.ProductService;
 import com.ecom.Ecommerce_SpringBoot.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import org.springframework.util.ObjectUtils;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Objects;
-import java.util.Optional;
 
 @Service
 public class CartServiceImpl implements CartService {
