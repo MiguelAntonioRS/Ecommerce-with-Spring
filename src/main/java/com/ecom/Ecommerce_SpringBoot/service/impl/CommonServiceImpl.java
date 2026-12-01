@@ -1,4 +1,4 @@
-package com.ecom.Ecommerce_SpringBoot.service.implement;
+package com.ecom.Ecommerce_SpringBoot.service.impl;
 
 import com.ecom.Ecommerce_SpringBoot.service.CommonService;
 import jakarta.servlet.http.HttpServletRequest;
