@@ -2,7 +2,7 @@ package com.ecom.Ecommerce_SpringBoot.controller;
 
 import com.ecom.Ecommerce_SpringBoot.entities.*;
 import com.ecom.Ecommerce_SpringBoot.service.*;
-import com.ecom.Ecommerce_SpringBoot.service.implement.CloudinaryService;
+import com.ecom.Ecommerce_SpringBoot.service.impl.CloudinaryService;
 import com.ecom.Ecommerce_SpringBoot.util.CommonUtil;
 import jakarta.mail.MessagingException;
 import jakarta.servlet.http.HttpServletRequest;
