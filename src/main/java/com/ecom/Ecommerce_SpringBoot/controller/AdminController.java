@@ -5,7 +5,7 @@ import com.ecom.Ecommerce_SpringBoot.entities.Product;
 import com.ecom.Ecommerce_SpringBoot.entities.ProductOrder;
 import com.ecom.Ecommerce_SpringBoot.entities.UserDtls;
 import com.ecom.Ecommerce_SpringBoot.service.*;
-import com.ecom.Ecommerce_SpringBoot.service.implement.CloudinaryService;
+import com.ecom.Ecommerce_SpringBoot.service.impl.CloudinaryService;
 import com.ecom.Ecommerce_SpringBoot.util.CommonUtil;
 import com.ecom.Ecommerce_SpringBoot.util.StatusOrder;
 import jakarta.servlet.http.HttpSession;
@@ -213,7 +213,6 @@ public class AdminController {
         product.setImage(currentImageUrl);
         Product updated = productService.updateProduct(product);
 
-        // Después de asignar la imagen...
         if (product.getDiscount() == null) {
             product.setDiscount(0);
         }
